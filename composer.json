@@ -5,7 +5,7 @@
     "license": "MIT",
     "require": {
         "php": ">=8.5.1",
-        "phpstan/phpstan": "^2.3"
+        "phpstan/phpstan": "^2.4"
     },
     "require-dev": {
         "phpstan/phpstan-strict-rules": "^2.0",

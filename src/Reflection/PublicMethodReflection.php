@@ -10,6 +10,7 @@ use PHPStan\Reflection\ClassMemberReflection;
 use PHPStan\Reflection\ClassReflection;
 use PHPStan\Reflection\ExtendedMethodReflection;
 use PHPStan\Reflection\ParametersAcceptor;
+use PHPStan\Reflection\SideEffects;
 use PHPStan\TrinaryLogic;
 use PHPStan\Type\Type;
 
@@ -201,6 +202,12 @@ final class PublicMethodReflection implements ExtendedMethodReflection
     public function getPureUnlessParameterPassedParameters(): array
     {
         return $this->originalMethod->getPureUnlessParameterPassedParameters();
+    }
+
+    #[\Override]
+    public function getSideEffects(): SideEffects
+    {
+        return $this->originalMethod->getSideEffects();
     }
 
     /**
