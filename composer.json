@@ -5,13 +5,13 @@
     "license": "MIT",
     "require": {
         "php": ">=8.5.1",
-        "phpstan/phpstan": "^2.3"
+        "phpstan/phpstan": "^2.4"
     },
     "require-dev": {
         "phpstan/phpstan-strict-rules": "^2.0",
         "phpstan/phpstan-deprecation-rules": "^2.0",
         "friendsofphp/php-cs-fixer": "^3.95",
-        "rector/rector": "^2.6",
+        "rector/rector": "^2.9.4",
         "pestphp/pest": "^5"
     },
     "autoload": {
